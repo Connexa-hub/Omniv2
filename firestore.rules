@@ -1,0 +1,12 @@
+// REQUIRED FIRESTORE INDEXES (create in Firebase Console > Indexes):
+// Collection: chats | Fields: userId ASC, lastModified DESC
+// Collection: projects | Fields: userId ASC, lastModified DESC
+
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if true;
+    }
+  }
+}

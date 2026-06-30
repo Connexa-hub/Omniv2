@@ -1,0 +1,8 @@
+{
+  "name": "ecommerce",
+  "version": "1.0.0",
+  "dependencies": {
+    "react": "latest",
+    "react-dom": "latest"
+  }
+}
